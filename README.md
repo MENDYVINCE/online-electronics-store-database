@@ -100,6 +100,24 @@ The `sql` folder contains:
    - `04_database_objects.sql`
    - `03_queries.sql`
 
+
+## Project Screenshots
+
+### Database Structure
+![Database Structure](screenshots/01_database_structure.png)
+
+### Customers Data
+![Customers Data](screenshots/02_customers_data.png)
+
+### Products Data
+![Products Data](screenshots/03_products_data.png)
+
+### SQL JOIN Results
+![SQL JOIN Results](screenshots/04_join_results.png)
+
+### Customer Orders View
+![Customer Orders View](screenshots/05_customer_orders_view.png)
+
 ## Project Scope
 
 This project focuses exclusively on the database layer. It does not include a frontend application or backend API.
